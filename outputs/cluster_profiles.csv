@@ -1,0 +1,5 @@
+Cluster,Count,Countries (sample),mean_gdpp,mean_income,mean_life_expec,mean_child_mort,mean_inflation
+0,46,"Afghanistan, Angola, Benin, Burkina Faso, Burundi, Cameroon, Central African Republic, Chad ... (+38 more)",1486.09,3024.41,59.5,93.11,11.73
+1,6,"Brunei, Kuwait, Luxembourg, Qatar, Singapore, United Arab Emirates",55116.67,83700.0,79.22,7.42,8.49
+2,85,"Albania, Algeria, Antigua and Barbuda, Argentina, Armenia, Azerbaijan, Bahrain, Bangladesh ... (+77 more)",6582.99,12918.12,72.51,22.62,7.9
+3,30,"Australia, Austria, Bahamas, Belgium, Canada, Cyprus, Czech Republic, Denmark ... (+22 more)",40213.33,37460.0,80.24,4.69,1.25
